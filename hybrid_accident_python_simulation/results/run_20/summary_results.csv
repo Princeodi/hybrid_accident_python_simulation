@@ -1,0 +1,17 @@
+Metric,Value
+total_events,20
+delivered_events,20
+failed_events,0
+packet_delivery_ratio_percent,100.0
+failover_events,6
+failover_percentage_of_events,30.0
+successful_failovers,6
+failover_success_rate_percent,100.0
+average_idt_seconds,1.0593
+average_atd_seconds,2.3029
+average_response_time_seconds,4.134
+average_gprs_latency_seconds,0.8295
+average_satellite_latency_seconds,5.7409
+critical_events,2
+serious_events,14
+minor_events,4
